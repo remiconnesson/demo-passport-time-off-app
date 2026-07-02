@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Vercel Passport | Live verification",
+  title: "Passport Time Off",
   description:
-    "A server-rendered proof that Vercel Passport authenticated the current request.",
+    "Request and track time off, secured by your verified Vercel Passport identity.",
 };
 
 export default function RootLayout({
@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-[#f4f4f0]">
       <body
         className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}
       >
